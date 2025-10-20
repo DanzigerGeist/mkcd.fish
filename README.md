@@ -7,7 +7,7 @@
 Install with [Fisher](https://github.com/jorgebucaran/fisher) by pointing it at this repository:
 
 ```fish
-fisher install aleksy/mkcd.fish
+fisher install DanzigerGeist/mkcd.fish
 ```
 
 Alternatively, from a local checkout you can run:
